@@ -5,3 +5,7 @@ To reset the authorization database, boot into the Recovery OS, mount the OS vol
 `rm "/Volumes/Macintosh HD/var/db/auth.db*"`
 
 You may need to replace `Macintosh HD` with the volume name of the disk.
+
+
+# Notes
+Once this has been performed, you will need to either re-install Crypt or re-configure the authorization database.
