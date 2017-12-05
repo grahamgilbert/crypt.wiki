@@ -4,7 +4,7 @@ The authorized plugin portion of Crypt logs to Apples new unified logging system
 
 To view logs **during** an enablement, most likely through ssh.
 ```bash
-/usr/bin/log stream --level debug --predicate '(subsystem == "com.grahamgilbert.crypt")'
+sudo /usr/bin/log stream --level debug --predicate '(subsystem == "com.grahamgilbert.crypt")'
 ```
 
 To view logs **afterwards**.
