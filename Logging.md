@@ -13,6 +13,6 @@ To view logs **afterwards**.
 sudo /usr/bin/log show --predicate '(subsystem == "com.grahamgilbert.crypt")' --style syslog --debug --info --last 24h
 ```
 
-### Checkin Script
+#### Checkin Script
 
 The Checkin portion of Crypt that escrows the key to the server logs to `/var/log/crypt.log`.
