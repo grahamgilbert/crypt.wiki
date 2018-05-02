@@ -38,6 +38,7 @@ The other supported way to set and manage Crypt's preferences is to use configur
 
 If you use the `/usr/bin/defaults` command to set values for keys in `com.grahamgilbert.crypt.plist`, remember that values default to the `string` type. If you are writing a boolean, integer, or array value, be sure to add the appropriate type flag. For example:
 
-`defaults write /Library/Preferences/com.grahamgilbert.crypt RemovePlist -bool false`
-
+``` bash
+/usr/bin/defaults write /Library/Preferences/com.grahamgilbert.crypt RemovePlist -bool false
+```
 See `man defaults` for a complete list of type flags.
