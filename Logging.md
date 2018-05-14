@@ -1,6 +1,6 @@
 ####  Authorized Plugin
 
-The authorized plugin portion of Crypt logs to Apples new unified logging system. You can view logs during a login or after with the `/usr/bin/log` command.
+The authorized plugin portion of Crypt (that handles FileVault Enablement and Key Rotation) logs to Apples new unified logging system. You can view logs during a login or after with the `/usr/bin/log` command.
 
 To view logs **during** an enablement, most likely through ssh.
 ```bash
