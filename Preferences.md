@@ -32,7 +32,7 @@ DO NOT use a text editor or plist editor to edit preferences located at `/Librar
 
 If you script the setting of Crypt preferences, do not use `PlistBuddy` or any tool designed to manipulate plists, for the same reasons as above. Instead, use the `/usr/bin/defaults` tool or call the CFPreferences methods in CoreFoundation. (https://developer.apple.com/documentation/corefoundation/preferences_utilities?language=objc)
 
-The other supported way to set and manage Crypt's preferences is to use configuration profiles. An example configuration profile can be found here. 
+The other supported way to set and manage Crypt's preferences is to use configuration profiles. An example configuration profile can be found [[here|https://github.com/grahamgilbert/crypt/blob/master/Example%20Crypt%20Profile.mobileconfig]]. 
 
 #### Using the `/usr/bin/defaults` command
 
