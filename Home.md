@@ -1,1 +1,1 @@
-Welcome to the crypt2 wiki!
+Welcome to the Crypt wiki! Please use the sidebar for navigation. -->
