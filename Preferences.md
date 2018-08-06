@@ -25,6 +25,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 | OutputPath | string | `/var/root/crypt_output.plist` | As of version 3.0.0 you can now define a new location for where the recovery key is written to.|
 | KeyEscrowInterval | integer | 1 | As of version 3.0.0 you can now define the time interval in Hours for how often Crypt tries to re-escrow the key to Crypt-Server after the first successful escrow.|
 | PostRunCommand | array | None | (Introduced in version 3.2.0) This is a command that is run after Crypt has detected an error condition with a stored key that cannot be resolved silently - either it has failed validation or the server has instructed the client to rotate the key. These cannot be resolved silently on APFS volumes, so the user will need to log in again. If you have a tool that can enforce a logout or a reboot, you can run it here. This preference can either be a string if your command has no spaces, or an array if there are spaces in the command.|
+| GenerateKey | boolean | False | As of version 3.1.0 you can now rotate/generate a new key by setting this Preference to True it will be set back to False after a successful rotation, NOTE: Setting via a Profile will be ignored. |
 
 ### Editing Preferences
 
