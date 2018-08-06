@@ -14,7 +14,7 @@ Presence of these lines can be confirmed via
 
 This can be managed via a configuration management tool (Puppet, Salt, ect), or via the following Munki checkinstall script, which will force a reinstall of Crypt if the authorizationdb entries are absent.
 
-```
+``` python
 #!/usr/bin/python
 
 from plistlib import readPlistFromString
