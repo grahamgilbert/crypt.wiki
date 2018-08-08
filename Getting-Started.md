@@ -18,3 +18,6 @@ You can have Crypt make new recovery keys for machines with FileVault already en
 4. Restart the machine and log in.
 5. Crypt should make a new key and escrow it.
 
+### Helpful tips
+
+* Force a check-in: `sudo /Library/Crypt/checkin`
