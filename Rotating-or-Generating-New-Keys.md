@@ -11,6 +11,7 @@ Crypt can easily rotate or generate new recovery keys of already encrypted machi
 <true/>
 ```
 
+
 As of version 3.1.0 you can now rotate/generate a new key by setting the `GenerateKey` Preference to a boolean of `True`, it will be set back to `False` after a successful rotation, NOTE: Using this method via a Profile will be ignored as you probably don't want to Rotate the key every time someone logs in or reboots.
 
 ## Note
