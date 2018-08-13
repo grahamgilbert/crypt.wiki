@@ -1,1 +1,0 @@
-If you have interest in managing BitLocker keys as well, we suggest using Johnny Ramos' [[windows client|https://github.com/johnnyramos/bitlocker2crypt]]. 
