@@ -15,7 +15,7 @@ Crypt can easily rotate or generate new recovery keys of already encrypted machi
 
 The above will only generate a new key during login if there is not already a key at the location set by the [[OutputPath preference|Preferences]].
 
-### New GenerateKey Preference
+### New GenerateNewKey Preference
 
-As of version 3.1.0 you can now rotate/generate a new key during login by setting the `GenerateKey` Preference to a boolean of `True`, it will be set back to `False` after a successful rotation, NOTE: Using this method via a Profile will be ignored as you probably don't want to Rotate the key every time someone logs in or reboots.
+As of version 3.1.0 you can now rotate/generate a new key during login by setting the `GenerateNewKey` Preference to a boolean of `True`, it will be set back to `False` after a successful rotation, NOTE: Using this method via a Profile will be ignored as you probably don't want to Rotate the key every time someone logs in or reboots.
 
