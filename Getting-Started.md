@@ -1,5 +1,3 @@
-Crypt is almost too easy, in just a few steps you'll be up and running.
-
 ### For machines that DON'T have FileVault enabled.
 
 1. Download the latest [[release|https://github.com/grahamgilbert/crypt/releases]].
