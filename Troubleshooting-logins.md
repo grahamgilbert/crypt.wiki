@@ -1,10 +1,17 @@
 If you are unable to login to a device that was previously working with Crypt, the Crypt.bundle may be damaged/missing or the authorization database may be damaged.
 
-To reset the authorization database, boot into the Recovery OS, mount the OS volume through Disk Utility and then run the following command:
+To reset the authorization database, boot into the Recovery OS then: 
 
-`rm "/Volumes/Macintosh HD/var/db/auth.db*"`
+* Open Disk Utility and mount Macintosh HD, and if you see it, Macintosh HD - Data
+* Close Disk Utility
+* Open Terminal from the Utilities menu
+* Run the following command: `rm "/Volumes/Macintosh HD/var/db/auth.db*"`
+  * You may need to replace `Macintosh HD` with the volume name of the disk if you have changed it.
 
-You may need to replace `Macintosh HD` with the volume name of the disk.
+
+
+
+
 
 
 # Notes
