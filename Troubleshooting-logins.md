@@ -4,9 +4,9 @@ To reset the authorization database, boot into the Recovery OS then:
 
 * Open Disk Utility and mount Macintosh HD, and if you see it, Macintosh HD - Data
 * Close Disk Utility
-* Open Terminal from the Utilities menu
+* Open Terminal from the Utilities menu at the top of the screen
 * Run the following command: `rm "/Volumes/Macintosh HD/var/db/auth.db*"`
-  * You may need to replace `Macintosh HD` with the volume name of the disk if you have changed it.
+  * You may need to replace `Macintosh HD` with the volume name of the disk if you have changed it
 
 
 
