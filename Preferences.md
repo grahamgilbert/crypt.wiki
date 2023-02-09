@@ -29,7 +29,7 @@ _(Scroll the table horizontally to see all columns -- GitHub's default view tend
 
 ### Editing Preferences
 
-DO NOT use a text editor or plist editor to edit preferences located at `/Library/Preferences/com.grahamgilbert.crypt.plist` or the equivalent files in `/var/root/Library/Preferences`.  Editing macOS preferences in this way are likely to lead to unexpected or unwanted results, as your changes may be ignored by macOS's preference caching. Instead, if you must manually change the values of one or more Munki preference, use the `/usr/bin/defaults` command. This is not unique to Munki -- the same recommendations apply to changing any macOS preference.
+DO NOT use a text editor or plist editor to edit preferences located at `/Library/Preferences/com.grahamgilbert.crypt.plist` or the equivalent files in `/var/root/Library/Preferences`.  Editing macOS preferences in this way are likely to lead to unexpected or unwanted results, as your changes may be ignored by macOS's preference caching. Instead, if you must manually change the values of one or more Crypt preference, use the `/usr/bin/defaults` command. This is not unique to Crypt -- the same recommendations apply to changing any macOS preference.
 
 If you script the setting of Crypt preferences, do not use `PlistBuddy` or any tool designed to manipulate plists, for the same reasons as above. Instead, use the `/usr/bin/defaults` tool or call the CFPreferences methods in CoreFoundation. (https://developer.apple.com/documentation/corefoundation/preferences_utilities?language=objc)
 
