@@ -7,12 +7,12 @@ For Crypt to function, the following lines must be included in authorizationdb:
 <string>Crypt:CryptGUI</string>
 <string>Crypt:Enablement,privileged</string>
 ```
-Presence of these lines can be confirmed via 
+Presence of these lines can be confirmed via
 ```
 /usr/bin/security authorizationdb read system.login.console
 ```
 
-This can be managed via a configuration management tool ([Puppet](https://github.com/airbnb/puppet-crypt), Salt, ect), or via the following Munki checkinstall script, which will force a reinstall of Crypt if the authorizationdb entries are absent. If you are using AutoPkg, use the [Crypt recipe from Graham's repo](https://github.com/autopkg/grahamgilbert-recipes/tree/master/Crypt) which includes this script already. If you are importing manually, be sure to update %version% in the script below to a string with the version of Crypt2 you are deploying with that pkginfo.
+This can be managed via a configuration management tool ([Puppet](https://github.com/airbnb/puppet-crypt), Salt, etc), or via the following Munki checkinstall script, which will force a reinstall of Crypt if the authorizationdb entries are absent. If you are using AutoPkg, use the [Crypt recipe from Graham's repo](https://github.com/autopkg/grahamgilbert-recipes/tree/master/Crypt) which includes this script already. If you are importing manually, be sure to update %version% in the script below to a string with the version of Crypt2 you are deploying with that pkginfo.
 
 ``` python
 #!/usr/bin/python
