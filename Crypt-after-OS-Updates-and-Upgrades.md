@@ -17,13 +17,13 @@ Presence of these lines can be confirmed via
 This can be managed via a configuration management tool ([Puppet](https://github.com/airbnb/puppet-crypt), Salt, etc), or via the following Munki checkinstall script, which will force a reinstall of Crypt if the authorizationdb entries are absent. If you are using AutoPkg, use the [Crypt recipe from Graham's repo](https://github.com/autopkg/grahamgilbert-recipes/tree/master/Crypt) which includes this script already. If you are importing manually, be sure to update %version% in the script below to a string with the version of Crypt2 you are deploying with that pkginfo.
 
 ```python
-#!/usr/local/munki/munki-python
+#!/Library/ManagedFrameworks/Python/Python3.framework/Versions/Current/bin/python3
 
 """This installcheck script template evaluates the installed version
 of Crypt as well as if Crypt is included properly in the authdb."""
 
 from subprocess import check_output
-from distutils.version import StrictVersion
+from packaging import version
 import plistlib
 import os
 
@@ -77,7 +77,7 @@ def main():
 
     # check if Crypt is up to date
     installed_vers = get_crypt_vers()
-    if StrictVersion(installed_vers) < StrictVersion(pkg_vers):
+    if version.parse(installed_vers) < version.parse(pkg_vers):
         # we are out of date compared to the pkg version
         exit(0)
 
