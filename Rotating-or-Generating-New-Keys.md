@@ -20,7 +20,7 @@ The above will only generate a new key during login if there is not already a ke
 As of version 3.1.0 you can now rotate/generate a new key during login by setting the `GenerateNewKey` Preference to a boolean of `True`, it will be set back to `False` after a successful rotation, NOTE: Using this method via a Profile will be ignored as you probably don't want to Rotate the key every time someone logs in or reboots.
 
 ```bash
-$ sudo defaults write /Library/Preferences/com.grahamgilbert.crypt GenerateNewKey -bool True
+sudo defaults write /Library/Preferences/com.grahamgilbert.crypt GenerateNewKey -bool True
 ```
 
 If you're looking to bulk-generate new FileVault keys for your Mac fleet but don't use Crypt or Crypt server, you may want to check out [Escrow Buddy](https://github.com/macadmins/escrow-buddy/) which also offers this feature.
